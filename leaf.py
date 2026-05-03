@@ -8,7 +8,7 @@ from tensorflow.keras.preprocessing.image import load_img
 from tensorflow.keras.preprocessing.image import img_to_array
 from tensorflow.keras.models import load_model
 
-filepath = 'D:/DISEASE DETECTION AND PREVENTION/Plant-Leaf-Disease-Prediction/model.h5'
+filepath = os.path.join(os.getcwd(), "model.h5")
 model = load_model(filepath)
 print(model)
 
@@ -74,7 +74,8 @@ def predict():
         filename = file.filename        
         print("@@ Input posted = ", filename)
         
-        file_path = os.path.join('D:/DISEASE DETECTION AND PREVENTION/Plant-Leaf-Disease-Prediction/static/upload/', filename)
+        upload_folder = os.path.join("static", "upload")
+        file_path = os.path.join(upload_folder, file.filename)
         file.save(file_path)
 
         print("@@ Predicting class......")
@@ -84,6 +85,6 @@ def predict():
     
 # For local system & cloud
 if __name__ == "__main__":
-    app.run(threaded=False,port=8080) 
+    app.run(host="0.0.0.0", port=8080)
     
     
