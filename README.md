@@ -11,13 +11,68 @@ This plant leaf disease detection project was developed using Python, Flask, Ten
 
 ![Images of the web app](Leaf%20Disease%20Prediction.png)
 
-## How to Use
+## 🚀 How to Use
 
-1. Clone the repository to your local machine.
-2. Install the necessary dependencies using `pip install -r requirements.txt`.
-3. Run the Flask web application using `python app.py`.
-4. Access the web application in your browser at `http://localhost:5000`.
-5. Upload images of plant leaves to get predictions for plant diseases.
+### 🔹 Run Locally
+
+1. Clone the repository:
+
+   ```
+   git clone https://github.com/sachitha07/plant-disease-detection.git
+   cd plant-disease-detection
+   ```
+
+2. Install required dependencies:
+
+   ```
+   pip install flask tensorflow numpy pillow h5py
+   ```
+
+3. Run the application:
+
+   ```
+   python leaf.py
+   ```
+
+4. Open your browser and go to:
+
+   ```
+   http://127.0.0.1:8080
+   ```
+
+5. Upload a plant leaf image to get disease prediction results.
+
+
+
+### 🐳 Run Using Docker
+
+1. Pull the Docker image:
+
+   ```
+   docker pull sachitha07/plant-disease-app:latest
+   ```
+
+2. Run the container:
+
+   ```
+   docker run -d -p 8080:8080 sachitha07/plant-disease-app:latest
+   ```
+
+3. Open your browser:
+
+   ```
+   http://localhost:8080
+   ```
+
+4. Upload an image and view predictions.
+
+
+
+### ⚠️ Notes
+
+* Make sure Docker Desktop is running before using Docker commands.
+* The model is pre-trained, so no training is required.
+
 
 ## Dataset
 
